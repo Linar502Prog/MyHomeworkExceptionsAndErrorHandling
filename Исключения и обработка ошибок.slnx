@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Исключения и обработка ошибок.vcxproj" Id="5b97556c-6de4-41cd-abdb-7689388b3211" />
+</Solution>
